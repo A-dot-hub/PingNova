@@ -171,7 +171,7 @@ sudo certbot --nginx -d yourdomain.com -d www.yourdomain.com
 
 ## Security Best Practices Implemented
 
-- **Helmet.js**: Secures Express apps by setting various HTTP headers.
+- **Helmet.js**: Secures Express app by setting various HTTP headers.
 - **Bcrypt**: Hashes user passwords before storing them in the database.
 - **JWT**: Stateless, secure authentication.
 - **Zod**: Strict input validation to prevent NoSQL/SQL injection and bad data.
